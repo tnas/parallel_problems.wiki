@@ -3,3 +3,4 @@ Some References
 * [Massachusetts Institute of Technology](http://courses.csail.mit.edu/6.884/spring10/labs/lab3.pdf)
 * [Cache Oblivious Stencil Computations](http://www.fftw.org/~athena/papers/ics05.pdf)
 * [Tiling Stencil Computations to Maximize Parallelism](http://www.csa.iisc.ernet.in/~cplse/papers/ukbr-sc-12-1.pdf)
+* [Implicit and Explicit Optimizations for Stencil Computations](https://crd.lbl.gov/assets/pubs_presos/mspc06-stencil.pdf)
